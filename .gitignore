@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Credentials (CRITICAL!)
+credentials/
+.env
+token.json
+
+# IDE
+.vscode/
+.idea/
+
+# Data
+data/logs/
+*.log
