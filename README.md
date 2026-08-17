@@ -4,7 +4,7 @@ Automated, personalized email outreach at scale using RAG (Retrieval-Augmented G
 
 ## 🎯 What It Does
 
-OutreachAI helps you send 1,800+ personalized job-seeking or cold outreach emails by:
+OutreachAI helps you send personalized job-seeking or cold outreach emails by:
 - **Retrieving company-specific context** using RAG (vector databases + embeddings)
 - **Generating unique, personalized emails** for each recipient using local LLMs (Ollama)
 - **Sending via Gmail API** with rate limiting, error handling, and delivery tracking
